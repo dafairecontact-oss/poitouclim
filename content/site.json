@@ -1,0 +1,28 @@
+{
+  "name": "Poitou Clim",
+  "origin": "https://poitouclim.fr",
+  "aliases": [
+    "www.poitouclim.fr",
+    "clim86.fr",
+    "www.clim86.fr",
+    "climpoitiers.fr",
+    "www.climpoitiers.fr"
+  ],
+  "towns": [
+    "Poitiers",
+    "Buxerolles",
+    "Migné-Auxances",
+    "Chasseneuil-du-Poitou",
+    "Jaunay-Marigny",
+    "Châtellerault",
+    "Naintré",
+    "Saint-Georges-lès-Baillargeaux",
+    "Dissay",
+    "Beaumont Saint-Cyr",
+    "Avanton",
+    "Neuville-de-Poitou",
+    "Vouneuil-sur-Vienne",
+    "Cenon-sur-Vienne"
+  ],
+  "verifiedAreas": []
+}

@@ -20,3 +20,5 @@ studio-instagram/
 *.tar.gz
 SERVEUR.md
 scripts/images.mjs
+content/mentions-legales.mdx
+content/confidentialite.mdx

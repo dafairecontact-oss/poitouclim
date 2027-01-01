@@ -1,0 +1,399 @@
+[
+  {
+    "path": "/",
+    "query": "climatisation réversible Vienne 86",
+    "brief": "Pose résidentielle de climatisation réversible dans la Vienne et demande de devis.",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Faites installer votre climatisation réversible.",
+    "title": "Climatisation réversible dans la Vienne (86) | Poitou Clim",
+    "description": "Demandez gratuitement un devis pour la pose d’une climatisation réversible à Poitiers, Châtellerault ou dans la Vienne. Décrivez votre logement en sept questions.",
+    "related": [
+      "/climatisation-poitiers/",
+      "/climatisation-chatellerault/",
+      "/climatisation-3-chambres/",
+      "/installation-climatisation-poitiers/"
+    ],
+    "author": null,
+    "modified": "2026-12-31",
+    "sources": [
+      {
+        "label": "ADEME · Choisir et dimensionner la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/bien-choisir-climatisation",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "Service Public · Boîtier extérieur, démarches et copropriété",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36778",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "DGCCRF · Contenu et acceptation du devis",
+        "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/devis",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "Ministère chargé de l’écologie · Fluides frigorigènes et attestations",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/substances-impact-climatique-fluides-frigorigenes",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "home"
+  },
+  {
+    "path": "/climatisation-poitiers/",
+    "query": "climatisation Poitiers",
+    "brief": "appartement, centre historique, règles de façade, renvoi Grand Poitiers",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Climatisation à Poitiers, par où commencer en appartement ?",
+    "title": "Climatisation à Poitiers en appartement | Poitou Clim",
+    "description": "Préparez un dossier de façade à Poitiers, du premier relevé de votre balcon aux questions à poser au syndic et au service urbanisme.",
+    "related": [
+      "/autorisation-climatisation-vienne/",
+      "/installation-climatisation-poitiers/",
+      "/prix-climatisation-poitiers/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "Insee · Poitiers, logements en 2023, tableau LOG T3",
+        "url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-86194",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "Grand Poitiers · Documents d’urbanisme par commune",
+        "url": "https://www.grandpoitiers.fr/habitat-urbanisme/plan-local-durbanisme/telecharger-les-plu-de-grand-poitiers",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "Service Public · Boîtier extérieur, démarches et copropriété",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36778",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/prix-climatisation-poitiers/",
+    "query": "prix climatisation Poitiers",
+    "brief": "grille de lecture du devis, raccordements, accès, mise en service, exclusions",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Comment lire un devis de climatisation à Poitiers ?",
+    "title": "Prix d’une climatisation à Poitiers, lire un devis | Poitou Clim",
+    "description": "Comparez les prestations comprises dans deux propositions de pose, les raccordements, la mise en service et les exclusions.",
+    "related": [
+      "/installation-climatisation-poitiers/",
+      "/unite-exterieure-climatisation/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "DGCCRF · Contenu et acceptation du devis",
+        "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/devis",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "ADEME · Choisir et dimensionner la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/bien-choisir-climatisation",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/installation-climatisation-poitiers/",
+    "query": "installateur clim Poitiers",
+    "brief": "dossier d’attestations, déroulement d’une visite, réception et SAV",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Que vérifier avec un installateur à Poitiers ?",
+    "title": "Installation de climatisation à Poitiers | Poitou Clim",
+    "description": "Préparez la visite technique, identifiez les intervenants et organisez la réception des travaux et le suivi de votre installation.",
+    "related": [
+      "/prix-climatisation-poitiers/",
+      "/autorisation-climatisation-vienne/",
+      "/pompe-a-chaleur-air-air-poitiers/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "Ministère chargé de l’écologie · Fluides frigorigènes et attestations",
+        "url": "https://www.ecologie.gouv.fr/politiques-publiques/substances-impact-climatique-fluides-frigorigenes",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "DGCCRF · Contenu et acceptation du devis",
+        "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/devis",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/climatisation-chatellerault/",
+    "query": "climatisation Châtellerault",
+    "brief": "différences de bâti, maisons et implantation du groupe, source Insee locale",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Où placer la climatisation à Châtellerault ?",
+    "title": "Climatisation à Châtellerault en maison | Poitou Clim",
+    "description": "Comparez une cour étroite et un jardin ouvert à Châtellerault pour préparer la visite et discuter de l’emplacement du groupe.",
+    "related": [
+      "/unite-exterieure-climatisation/",
+      "/climatisation-maison-etage/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "Insee · Châtellerault, logements en 2023, tableau LOG T3",
+        "url": "https://www.insee.fr/fr/statistiques/2011101?geo=COM-86066",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "Service Public · Boîtier extérieur, démarches et copropriété",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36778",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "ADEME · Choisir et dimensionner la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/bien-choisir-climatisation",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/pompe-a-chaleur-air-air-poitiers/",
+    "query": "pompe à chaleur air air Poitiers",
+    "brief": "réversibilité, chauffage complémentaire, distinction air-eau",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Une pompe à chaleur air-air à Poitiers, pour quel usage ?",
+    "title": "Pompe à chaleur air-air à Poitiers | Poitou Clim",
+    "description": "Distinguez le chauffage des pièces, le rafraîchissement et la production d’eau chaude avant de décrire votre besoin à un professionnel.",
+    "related": [
+      "/climatisation-maison-100m2/",
+      "/consommation-climatisation-nuit/",
+      "/mitsubishi-ou-daikin/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "ADEME · Choisir et dimensionner la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/bien-choisir-climatisation",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "EDF · Chauffage par PAC air-air ou air-eau",
+        "url": "https://particulier.edf.fr/fr/accueil/guide-energie/electricite/pac-chauffage.html",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/climatisation-maison-100m2/",
+    "query": "climatisation maison 100 m²",
+    "brief": "deux plans de même surface, orientation, isolation, portes fermées",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Climatiser une maison de 100 m², deux plans différents",
+    "title": "Climatisation d’une maison de 100 m² | Poitou Clim",
+    "description": "Comparez deux maisons de même surface et repérez les pièces à traiter selon les horaires, l’exposition et les portes fermées.",
+    "related": [
+      "/climatisation-3-chambres/",
+      "/climatisation-maison-etage/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "ADEME · Choisir et dimensionner la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/bien-choisir-climatisation",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "ADEME · Limiter la consommation de la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/climatisation-limiter-consommation-electricite",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/climatisation-3-chambres/",
+    "query": "climatiser 3 chambres",
+    "brief": "trois usages nocturnes, souffle et implantation, limites du couloir",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Comment rafraîchir trois chambres la nuit ?",
+    "title": "Climatisation de trois chambres | Poitou Clim",
+    "description": "Préparez un plan de nuit en tenant compte des lits, des horaires de sommeil et du souffle dans chaque chambre.",
+    "related": [
+      "/consommation-climatisation-nuit/",
+      "/climatisation-maison-etage/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "ADEME · Choisir et dimensionner la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/bien-choisir-climatisation",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "ADEME · Limiter la consommation de la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/climatisation-limiter-consommation-electricite",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/autorisation-climatisation-vienne/",
+    "query": "autorisation climatisation Poitiers",
+    "brief": "arbre de décision, adresse, copropriété, mairie, patrimoine",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Quelle autorisation pour installer une climatisation dans la Vienne ?",
+    "title": "Autorisation de climatisation dans la Vienne | Poitou Clim",
+    "description": "Identifiez les interlocuteurs et les documents à réunir selon l’adresse, la façade et la situation de votre logement.",
+    "related": [
+      "/climatisation-poitiers/",
+      "/unite-exterieure-climatisation/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "Service Public · Boîtier extérieur, démarches et copropriété",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36778",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "Grand Poitiers · Documents d’urbanisme par commune",
+        "url": "https://www.grandpoitiers.fr/habitat-urbanisme/plan-local-durbanisme/telecharger-les-plu-de-grand-poitiers",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/unite-exterieure-climatisation/",
+    "query": "où installer unité extérieure",
+    "brief": "voisinage, bruit, maintenance, condensats, obstacles",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Où installer l’unité extérieure ?",
+    "title": "Unité extérieure de climatisation et voisinage | Poitou Clim",
+    "description": "Examinez le passage de l’air, l’accès pour l’entretien et les fenêtres proches avant de retenir un emplacement.",
+    "related": [
+      "/climatisation-chatellerault/",
+      "/autorisation-climatisation-vienne/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "Service Public · Boîtier extérieur, démarches et copropriété",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36778",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "ADEME · Choisir et dimensionner la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/bien-choisir-climatisation",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/mitsubishi-ou-daikin/",
+    "query": "Mitsubishi ou Daikin",
+    "brief": "comparer deux modèles identifiés avec fiches fabricant datées et conditions d’essai identiques",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Comment comparer deux offres Mitsubishi Electric et Daikin ?",
+    "title": "Mitsubishi Electric ou Daikin, comparer les fiches | Poitou Clim",
+    "description": "Préparez une comparaison de deux références précises avec leurs conditions de mesure, les fonctions utiles et le suivi proposé.",
+    "related": [
+      "/pompe-a-chaleur-air-air-poitiers/",
+      "/prix-climatisation-poitiers/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "ADEME · Choisir et dimensionner la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/bien-choisir-climatisation",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/consommation-climatisation-nuit/",
+    "query": "consommation clim la nuit",
+    "brief": "méthode de mesure au compteur, facteurs, limites, sans promesse chiffrée",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Comment suivre la consommation de la climatisation la nuit ?",
+    "title": "Consommation nocturne de la climatisation | Poitou Clim",
+    "description": "Tenez un relevé de plusieurs nuits et distinguez ce que votre compteur permet de mesurer des effets du reste du logement.",
+    "related": [
+      "/climatisation-3-chambres/",
+      "/pompe-a-chaleur-air-air-poitiers/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "ADEME · Limiter la consommation de la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/climatisation-limiter-consommation-electricite",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "ADEME · Choisir et dimensionner la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/bien-choisir-climatisation",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  },
+  {
+    "path": "/climatisation-maison-etage/",
+    "query": "climatisation maison étage",
+    "brief": "circulation de l’air, cage d’escalier, distribution, chemins de liaisons",
+    "status": "draft",
+    "indexable": false,
+    "h1": "Comment rafraîchir l’étage d’une maison ?",
+    "title": "Climatisation d’une maison à étage | Poitou Clim",
+    "description": "Tracez les passages entre les niveaux et les pièces de nuit pour préparer les questions de distribution et de raccordement.",
+    "related": [
+      "/climatisation-maison-100m2/",
+      "/climatisation-3-chambres/"
+    ],
+    "author": null,
+    "modified": null,
+    "sources": [
+      {
+        "label": "ADEME · Choisir et dimensionner la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/bien-choisir-climatisation",
+        "date": "2026-12-31"
+      },
+      {
+        "label": "ADEME · Limiter la consommation de la climatisation",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/climatiser-rafraichir/climatisation-limiter-consommation-electricite",
+        "date": "2026-12-31"
+      }
+    ],
+    "kind": "guide"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "name": "poitou-clim",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "NEXT_TELEMETRY_DISABLED=1 next dev --hostname 127.0.0.1",
+    "build": "NEXT_TELEMETRY_DISABLED=1 next build --webpack",
+    "build:cloudflare": "npm run build && node scripts/preview.mjs --cloudflare",
+    "start": "NEXT_TELEMETRY_DISABLED=1 next start --hostname 127.0.0.1",
+    "lint": "eslint app components lib proxy.ts",
+    "check": "tsc --noEmit",
+    "test": "node tests/check.mjs",
+    "test:seo": "node tests/seo.mjs",
+    "test:prod": "node tests/production.mjs",
+    "test:api": "node tests/api.mjs",
+    "test:views": "node tests/views.mjs",
+    "test:unit": "node tests/unit.mjs",
+    "test:sql": "bash supabase/check-local.sh"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.5",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.0",
+    "@types/node": "20.19.41",
+    "@types/react": "19.2.16",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.7",
+    "playwright-core": "1.66.0",
+    "tailwindcss": "4.3.0",
+    "typescript": "5.9.3"
+  }
+}
